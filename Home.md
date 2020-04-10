@@ -1,2 +1,14 @@
-# Ссылка на скачивание
-[Ссылка](https://vk.com/doc178595782_542966297?hash=8ec0e92362af258f8d&dl=e699e1cf49ad78000f)
+# **_Natural ~ A Scrolling Platformer_**
+![](https://sun1-30.userapi.com/45cNx4W01zT8N4kcjbHWhVcmGPZlcHhzQKtORw/HozmeH62Ems.jpg)
+1. 
+[Описание игры](Описание_игры)
+***
+2. 
+[Правила игры](Правила_игры)
+***
+3. 
+[Установка](Ссылка_на_скачивание)
+***
+4.
+[Код](Разработка)
+
